@@ -1,0 +1,22 @@
+# Sensitive data
+data/
+.kaggle/
+kaggle.json
+
+# Large files
+.vector_cache/
+embeddings/
+models/
+*.pt
+*.csv
+
+# Model files
+*.keras
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment files
+.env
+venv/
